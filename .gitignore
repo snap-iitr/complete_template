@@ -1,0 +1,43 @@
+# -----------------------
+# Node / Express (backend)
+# -----------------------
+backend/node_modules/
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+# -----------------------
+# React / Frontend
+# -----------------------
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# -----------------------
+# Docker
+# -----------------------
+docker-compose.override.yml
+.env
+db_data/
+frontend_dist/
+
+# -----------------------
+# System files
+# -----------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+
+# -----------------------
+# IDEs / Editors
+# -----------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
